@@ -19,7 +19,7 @@ The highest score is saved locally in hiscore.txt.<br><br>
 
 ⚙️ Installation & Setup<br>
 Clone the repository:<br>
-git clone https://github.com/your-username/The-Color-Game.git<br>
+git clone https://github.com/A-Saraf/Permeable-Color.git<br>
 cd The-Color-Game<br><br>
 
 Install dependencies:<br>
